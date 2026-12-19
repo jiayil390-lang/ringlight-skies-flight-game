@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ringlight Skies — fly through the golden rings</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="800" aria-label="Ringlight Skies game canvas"></canvas>
+
+  <section id="title-screen" class="overlay">
+    <div class="panel title-panel">
+      <p class="kicker">✈ A 90-SECOND FLIGHT THROUGH THE DUSK</p>
+      <h1>Ringlight<br>Skies</h1>
+      <p class="tagline">Thread your little plane through <strong>12 golden rings</strong>,
+        scoop up star shards, and dodge the storm orbs.</p>
+      <ul class="howto">
+        <li><span class="badge gold">◎</span> Fly through a ring's center — combo grows, score pops</li>
+        <li><span class="badge star">★</span> Grab star shards for bonus points</li>
+        <li><span class="badge storm">☁</span> Storm orbs cost a heart — you have three</li>
+      </ul>
+      <button id="start-btn" class="big-btn" type="button">▶&nbsp; Take off</button>
+      <p class="controls-line">Move: <kbd>Mouse</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / arrow keys
+        &nbsp;·&nbsp; <kbd>Space</kbd> boost &nbsp;·&nbsp; <kbd>P</kbd> pause &nbsp;·&nbsp; <kbd>M</kbd> sound</p>
+    </div>
+  </section>
+
+  <section id="end-screen" class="overlay hidden">
+    <div class="panel end-panel">
+      <p id="end-kicker" class="kicker">FLIGHT COMPLETE</p>
+      <h2 id="end-title">You lit up the sky!</h2>
+      <div id="end-grade" class="grade">S</div>
+      <dl id="end-stats" class="stats"></dl>
+      <button id="again-btn" class="big-btn" type="button">↻&nbsp; Fly again</button>
+      <p class="controls-line">or press <kbd>Enter</kbd></p>
+    </div>
+  </section>
+
+  <div id="pause-banner" class="hidden">⏸ Paused — press <kbd>P</kbd> to resume</div>
+  <footer id="hint-bar">🖱 Mouse / WASD to steer · Space = boost · Thread the ◎ rings · Dodge the ☁ storm orbs · M = sound</footer>
+</main>
+<script src="sound.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
